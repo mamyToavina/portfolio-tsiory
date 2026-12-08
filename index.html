@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7f4">
+  <meta name="description" content="Portfolio de Mialy Tsiory, étudiante en informatique et développeuse web en devenir à Madagascar.">
+  <title>Mialy Tsiory — Développeuse web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header" id="accueil">
+    <div class="nav-wrap">
+      <a class="wordmark" href="#accueil" aria-label="Mialy Tsiory, accueil">mt<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu">
+        <span></span><span></span>
+      </button>
+      <nav class="navigation" id="navigation" aria-label="Navigation principale">
+        <a href="#apropos">À propos</a>
+        <a href="#projets">Projets</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#competences">Compétences</a>
+        <a class="nav-contact" href="#contact">Me contacter <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Étudiante en informatique <span class="eyebrow-divider">/</span> Madagascar</p>
+        <h1 id="hero-title">Je donne vie<br>aux idées <em>du web.</em></h1>
+        <p class="hero-intro">Moi, c’est <strong>Mialy Tsiory</strong>. J’apprends à concevoir des expériences numériques claires, utiles et agréables à parcourir — une ligne de code après l’autre.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projets">Découvrir mes projets <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#apropos">En savoir plus <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>Curieuse par nature, développeuse en devenir.</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Portrait de Mialy Tsiory">
+        <div class="portrait-frame"><img src="assets/img/tsiory.jpg" alt="Portrait de Mialy Tsiory devant un jardin verdoyant" fetchpriority="high"></div>
+        <div class="portrait-stamp" aria-hidden="true"><span>CRÉER</span><span class="stamp-star">✳</span><span>APPRENDRE</span></div>
+        <span class="visual-index" aria-hidden="true">01 — 04</span>
+      </div>
+      <a class="scroll-cue" href="#apropos" aria-label="Défiler vers la suite"><span></span> FAIRE DÉFILER</a>
+    </section>
+
+    <section class="intro-band" id="apropos" aria-labelledby="about-title">
+      <div class="section-shell intro-inner reveal">
+        <p class="eyebrow eyebrow-light">01 <span>/</span> UN PEU DE MOI</p>
+        <div class="intro-content">
+          <h2 id="about-title">Le numérique m’attire<br>parce qu’il <em>relie.</em></h2>
+          <div class="intro-text">
+            <p>Je suis étudiante en deuxième année d’IGGLIA à l’ISPM. J’aime comprendre comment les choses fonctionnent, puis transformer cette curiosité en interfaces accessibles et bien pensées.</p>
+            <p>Je construis mes bases en développement web et je progresse en pratiquant : maquettes, petits projets et nouvelles technologies. Je suis particulièrement intéressée par le développement front-end et le travail en équipe.</p>
+            <a class="underlined-link" href="#contact">Une idée à partager ? <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="about-facts">
+          <div><span class="fact-number">02</span><span class="fact-label">année d’études<br>en cours</span></div>
+          <div><span class="fact-number">03</span><span class="fact-label">projets<br>présentés</span></div>
+          <div><span class="fact-number">∞</span><span class="fact-label">choses à<br>apprendre</span></div>
+          <p class="facts-aside">Toujours en mouvement,<br>toujours en apprentissage.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section section-shell section-space" id="projets" aria-labelledby="projects-title">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">02 <span>/</span> SÉLECTION</p><h2 id="projects-title">Des idées mises<br><em>en pratique.</em></h2></div>
+        <p class="heading-aside">Projets personnels &amp; exercices<br>de formation</p>
+      </div>
+      <div class="project-list">
+        <article class="project-card project-one reveal">
+          <div class="project-art art-organic" aria-hidden="true"><div class="organic-window"><span class="art-kicker">PHOTOGRAPHIE · COLLECTIONS</span><div class="leaf-shape leaf-one"></div><div class="leaf-shape leaf-two"></div><div class="art-label">galerie<br>photo<span>images &amp; inspirations.</span></div><div class="art-circle">01</div></div></div>
+          <div class="project-info"><p class="project-number">PROJET 01 <span>—</span> GALERIE PHOTO</p><h3>Galerie Photo</h3><p>Une collection de photos organisée en plusieurs catégories, présentée dans une galerie claire et agréable à parcourir.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>Galerie</span></div><a class="project-link" href="#contact" aria-label="Parler du projet Galerie Photo">En parler <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card project-two reveal">
+          <div class="project-art art-dashboard" aria-hidden="true"><div class="dash-window"><div class="dash-top"><span class="dash-logo">H.</span><span>Hotel Mada</span><span class="dash-avatar">M</span></div><div class="dash-greeting">Séjour à Madagascar <span>☀</span></div><div class="dash-subtitle">Trouvez votre prochain hôtel</div><div class="dash-stats"><div><small>DESTINATIONS</small><b>06 <i>régions</i></b></div><div><small>HÉBERGEMENTS</small><b>120<small>+</small></b></div></div><div class="dash-chart"><span style="--h:32%"></span><span style="--h:55%"></span><span style="--h:42%"></span><span style="--h:78%"></span><span style="--h:63%"></span><span style="--h:91%"></span><span style="--h:70%"></span></div><div class="dash-days"><span>ANT</span><span>TAN</span><span>FIA</span><span>MOR</span><span>TOL</span><span>DIE</span><span>+</span></div></div></div>
+          <div class="project-info"><p class="project-number">PROJET 02 <span>—</span> GUIDE D’HÔTELS</p><h3>Hotel Mada</h3><p>Un site pour découvrir et consulter les hôtels de Madagascar, avec des établissements classés par destination.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>Madagascar</span></div><a class="project-link" href="#contact" aria-label="Parler du projet Hotel Mada">En parler <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card project-three reveal">
+          <div class="project-art art-editorial" aria-hidden="true"><div class="editorial-page"><span class="editorial-top">PORTFOLIO PERSONNEL <span>MIALY TSIORY</span></span><div class="editorial-sun"></div><div class="editorial-title">Mon univers<br><em>en ligne.</em></div><div class="editorial-bottom"><span>03 / 03</span><span>PROJETS, COMPÉTENCES &amp; CONTACT</span></div></div></div>
+          <div class="project-info"><p class="project-number">PROJET 03 <span>—</span> SITE PERSONNEL</p><h3>Mon portfolio</h3><p>Mon portfolio présente mes projets, mes compétences et mon parcours dans un site web personnel conçu pour le bureau et le mobile.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="#contact" aria-label="Parler du projet Portfolio">En parler <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+      <p class="project-disclaimer">Trois projets web autour de la photographie, du voyage et de mon parcours.</p>
+    </section>
+
+    <section class="skills-section" id="competences" aria-labelledby="skills-title">
+      <div class="section-shell skills-inner section-space">
+        <div class="section-heading reveal"><div><p class="eyebrow">03 <span>/</span> MA BOÎTE À OUTILS</p><h2 id="skills-title">Les bases, puis<br><em>la suite.</em></h2></div><p class="heading-aside">Des compétences que je<br>renforce chaque jour.</p></div>
+        <div class="skills-grid reveal">
+          <article class="skill-group"><span class="skill-index">A</span><h3>Développement</h3><ul><li>HTML sémantique</li><li>CSS &amp; mise en page responsive</li><li>JavaScript — bases &amp; DOM</li><li>Git &amp; GitHub — bases</li></ul></article>
+          <article class="skill-group"><span class="skill-index">B</span><h3>Conception</h3><ul><li>Maquettes et prototypage</li><li>Principes UI / UX</li><li>Accessibilité web — fondamentaux</li><li>Attention aux détails visuels</li></ul></article>
+          <article class="skill-group"><span class="skill-index">C</span><h3>Façon de travailler</h3><ul><li>Curiosité &amp; apprentissage continu</li><li>Organisation et autonomie</li><li>Écoute &amp; communication</li><li>Esprit d’équipe</li></ul></article>
+        </div>
+        <p class="skills-footnote"><span class="status-dot"></span> En apprentissage continu — chaque projet est une occasion de progresser.</p>
+      </div>
+    </section>
+
+    <section class="education-section section-shell section-space" id="parcours" aria-labelledby="education-title">
+      <div class="education-layout reveal">
+        <div class="education-heading"><p class="eyebrow">04 <span>/</span> MON PARCOURS</p><h2 id="education-title">Apprendre<br>pour <em>construire.</em></h2><p>Un parcours qui m’a menée vers les technologies de l’information et la création numérique.</p></div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-dot"></span><p class="timeline-date">EN COURS</p><h3>Deuxième année — IGGLIA</h3><p class="timeline-school">ISPM · Madagascar</p><p>Formation en informatique, multimédia, technologies de l’information et de la communication. Parcours en cours.</p></article>
+          <article class="timeline-item"><span class="timeline-dot"></span><p class="timeline-date">FORMATION SECONDAIRE</p><h3>Baccalauréat</h3><p class="timeline-school">LP FJKM Zoara · Ambohimandroso</p><p>Spécialité et année à compléter.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-shell contact-inner section-space">
+        <div class="contact-copy reveal"><p class="eyebrow eyebrow-light">05 <span>/</span> PRENONS CONTACT</p><h2 id="contact-title">On commence<br>par <em>bonjour ?</em></h2><p>Une question, une idée de projet ou simplement envie d’échanger ? Écrivez-moi, je vous répondrai avec plaisir.</p><a class="contact-email" href="mailto:mialimampiononatsihoriniaina@gmail.com">mialimampiononatsihoriniaina@gmail.com <span aria-hidden="true">↗</span></a><p class="contact-email-note">Adresse à remplacer par votre adresse e-mail réelle avant publication.</p><div class="social-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div></div>
+        <form class="contact-form reveal" id="contact-form">
+          <label for="name">Votre nom</label><input id="name" name="name" type="text" placeholder="Comment vous appelez-vous ?" autocomplete="name" required>
+          <label for="email">Votre adresse e-mail</label><input id="email" name="email" type="email" placeholder="vous@exemple.com" autocomplete="email" required>
+          <label for="message">Votre message</label><textarea id="message" name="message" rows="4" placeholder="Parlons de votre idée…" required></textarea>
+          <button class="button button-light" type="submit">Préparer mon message <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" aria-live="polite">Le formulaire ouvre votre application e-mail.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-wave" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,64 C180,120 300,4 500,48 C700,94 800,118 1010,53 C1200,-5 1310,30 1440,66 L1440,120 L0,120 Z"></path><path class="wave-line" d="M0,49 C180,105 300,-11 500,33 C700,79 800,103 1010,38 C1200,-20 1310,15 1440,51"></path></svg></div>
+    <div class="section-shell footer-content"><a class="wordmark footer-mark" href="#accueil">mt<span>.</span></a><p>Fait avec curiosité et beaucoup de café.</p><a href="#accueil" class="back-top">RETOUR EN HAUT <span aria-hidden="true">↑</span></a><small>© <span id="year"></span> Mialy Tsiory</small></div>
+  </footer>
+</body>
+</html>
