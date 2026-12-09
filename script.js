@@ -1,4 +1,4 @@
-"use strict";
+/*"use strict";
 
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector(".navigation");
@@ -22,4 +22,4 @@ if ("IntersectionObserver" in window) {
   revealItems.forEach((item) => revealObserver.observe(item));
 } else {
   revealItems.forEach((item) => item.classList.add("is-visible"));
-}
+}*/
